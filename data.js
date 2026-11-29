@@ -20,6 +20,55 @@
 
 const PAW_DATA = [
   {
+    "name": "萨摩耶耶",
+    "url": "https://samoyeye.com/sign-up?aff=nCJu",
+    "note": "注册送1",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "荔枝",
+    "url": "https://cdn.lizhiapi.sbs/sign-up?aff=5fsI",
+    "note": "注册送2，价格便宜",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "龙族",
+    "url": "https://api.dragonrajai.online/sign-up?aff=0Ikm",
+    "note": "注册送1.5",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "r的api小站",
+    "url": "https://api.xiaor.xyz/sign-up?aff=Vp46",
+    "note": "注册送6",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "双子星",
+    "url": "https://gemini-proxy.top/sign-up?aff=mPqM",
+    "note": "注册送50，可领免费对话",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "初雪",
+    "url": "https://www.chuxue.chat/sign-up?aff=8j1e",
+    "note": "有试吃",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "模型汇",
+    "url": "https://api.mox汇.top/sign-up?aff=F48N7",
+    "note": "注册送1",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
     "name": "幸运熊",
     "url": "http://lucky-bear.asia/sign-up?aff=IT1R",
     "note": "注册送1.5",
@@ -546,7 +595,7 @@ const PAW_DATA = [
   },
   {
     "name": "小鸡农场",
-    "url": "https://api.68886868.xyz/sign-up?aff=Cndr",
+    "url": "https://ckffai.com/sign-up?aff=Cndr",
     "note": "送0.3",
     "cat": "付费",
     "sign": "不可签到"
@@ -862,6 +911,11 @@ const PAW_DATA = [
 ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-11-29",
+    "title": "上新与更新",
+    "content": "新增站点：萨摩耶耶、荔枝、龙族、r的api小站、双子星、初雪、模型汇。\n小鸡农场链接已更新。\n强烈推荐 Anx：已接入 ElevenLabs 模型，可对接第三方，克隆便宜，优先尝试。"
+  },
   {
     "date": "2026-11-24",
     "title": "七站上新 · 站点补充",
