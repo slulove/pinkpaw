@@ -20,6 +20,20 @@
 
 const PAW_DATA = [
   {
+    "name": "Anx",
+    "url": "https://11lab.cn/sign-up?aff=AQKk",
+    "note": "有试吃，有ElevenLabs模型和生图模型",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "折光",
+    "url": "https://zheguang.top/register?aff=AKTLPVNPMV9B",
+    "note": "有1额度试吃",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
     "name": "萨摩耶耶",
     "url": "https://samoyeye.com/sign-up?aff=nCJu",
     "note": "注册送1",
@@ -70,7 +84,7 @@ const PAW_DATA = [
   },
   {
     "name": "幸运熊",
-    "url": "http://lucky-bear.asia/sign-up?aff=IT1R",
+    "url": "http://lucky-bear.asia/sign-up?aff=Q1tk",
     "note": "注册送1.5",
     "cat": "付费",
     "sign": "可签到"
@@ -147,7 +161,7 @@ const PAW_DATA = [
   },
   {
     "name": "星期五",
-    "url": "https://api.fri5.top/sign-up?aff=XvYh",
+    "url": "https://cn.fri5.top/sign-up?aff=XvYh",
     "note": "有试吃",
     "cat": "付费",
     "sign": "可签到"
@@ -217,7 +231,7 @@ const PAW_DATA = [
   },
   {
     "name": "piu",
-    "url": "https://piu.du4s.com/sign-up?aff=Vp9v",
+    "url": "https://piu.cafe/sign-up?aff=Vp9v",
     "note": "主哈基米，有疯狂星期五活动，详情见公告。有时站内价格活动会变，记得进群",
     "cat": "付费",
     "sign": "可签到"
@@ -422,13 +436,6 @@ const PAW_DATA = [
     "name": "大米饭",
     "url": "https://damifan.xyz/sign-up?aff=rwL0",
     "note": "有试吃，无签到",
-    "cat": "付费",
-    "sign": "不可签到"
-  },
-  {
-    "name": "Anx",
-    "url": "https://anxforever.shop/sign-up?aff=AQKk",
-    "note": "有试吃，有tts模型11labs",
     "cat": "付费",
     "sign": "不可签到"
   },
@@ -911,6 +918,11 @@ const PAW_DATA = [
 ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-12-01",
+    "title": "站点更新 · 强推 Anx",
+    "content": "🌟 强烈推荐 Anx（列表第一位）：已接入 ElevenLabs 语音模型（含免费 v4 模型，可对接第三方），生图每日免费 20 次。\n\n🆕 新增站点：折光（可签到，站内目前 Claude 满血低价）。\n\n🔄 链接更新：piu、星期五已同步最新域名；幸运熊已换新邀请链接（目前暂时关闭注册）。"
+  },
   {
     "date": "2026-11-29",
     "title": "上新与更新",
