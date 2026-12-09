@@ -27,6 +27,55 @@ const PAW_DATA = [
     "sign": "不可签到"
   },
   {
+    "name": "红联 API（red）",
+    "url": "https://redapi.vip/register?aff=BX823CEJT4YK",
+    "note": "QQ群签到有门槛",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "Ripp",
+    "url": "http://ripp.best/sign-up?aff=Onxi",
+    "note": "有抗截断模型",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "SunAPI",
+    "url": "https://sunapi.5201201314.top/sign-up?aff=abh9",
+    "note": "注册送10",
+    "cat": "公益",
+    "sign": "可签到"
+  },
+  {
+    "name": "Tao",
+    "url": "http://newapi.qwqtao.com/sign-up?aff=sf8d",
+    "note": "注册送0.2，生图一分起",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "Vivian1",
+    "url": "https://vivian1.up.railway.app/sign-up?aff=YNwF",
+    "note": "注册送0.2额度",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "生图小站",
+    "url": "https://llm.lyzm.xyz/sign-up?aff=5CDp",
+    "note": "生图很便宜",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "Himmel Relay Station",
+    "url": "https://api.himmelai.cc/sign-up?aff=oHbb",
+    "note": "注册送1.5",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
     "name": "折光",
     "url": "https://zheguang.top/register?aff=AKTLPVNPMV9B",
     "note": "有1额度试吃",
@@ -870,7 +919,7 @@ const PAW_DATA = [
     "name": "风辞云",
     "url": "https://ezch.xydaim.cn/register?aff=2C3JENBJWLVX",
     "note": "注册送12.5",
-    "cat": "付费",
+    "cat": "公益",
     "sign": "可签到"
   },
   {
@@ -918,6 +967,11 @@ const PAW_DATA = [
 ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-12-09",
+    "title": "七站上新 · 风辞云分类调整",
+    "content": "新增付费站\n红联 API（red）：QQ群签到有门槛；注册后加入QQ群可领取一张50元日卡，领取规则以群内公告为准。\nRipp：有抗截断模型，不可签到。\nTao：注册送0.2，生图一分起。\nVivian1：注册送0.2额度。\n生图小站：生图很便宜。\nHimmel Relay Station：新站，注册送1.5，近期有充值活动，详情以站内公告为准。\n\n新增公益站\nSunAPI：注册送10，可签到。\n\n站点调整\n风辞云：已从付费区移至公益区，可签到。"
+  },
   {
     "date": "2026-12-01",
     "title": "站点更新 · 强推 Anx",
