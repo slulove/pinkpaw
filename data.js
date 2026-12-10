@@ -20,9 +20,23 @@
 
 const PAW_DATA = [
   {
+    "name": "wmxs",
+    "url": "https://api.wmxs.tech/sign-up?aff=eljX",
+    "note": "有11labs语音模型，可接第三方",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "伍六柒",
+    "url": "https://api.fivesixseven.xyz/sign-up?aff=ScQ4",
+    "note": "注册送试吃，Q群签到",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
     "name": "Anx",
     "url": "https://11lab.cn/sign-up?aff=AQKk",
-    "note": "有试吃，有ElevenLabs模型和生图模型",
+    "note": "有试吃，有生图模型",
     "cat": "付费",
     "sign": "不可签到"
   },
@@ -923,13 +937,6 @@ const PAW_DATA = [
     "sign": "可签到"
   },
   {
-    "name": "炉边酒馆",
-    "url": "https://pub.elsworld.cn:7100/sign-up?aff=MCxp",
-    "note": "注册送12",
-    "cat": "付费",
-    "sign": "可签到"
-  },
-  {
     "name": "一枝春",
     "url": "https://yizhichun.online/register?aff=KYCLNVXSNHLA",
     "note": "走邀请注册进群送3",
@@ -967,6 +974,11 @@ const PAW_DATA = [
 ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-12-10",
+    "title": "站点更新 · 置顶推荐 wmxs",
+    "content": "🌟 置顶推荐：wmxs 配备 11labs 语音模型，支持直接接入第三方工具使用。\n\n🔄 站点调整：\nAnx 的 11labs TTS 语音模型已下架，请勿继续用于语音配置；站内目前有一分多的哈基米 3.8 等低价模型可按需选用。\n\n🆕 新增站点：伍六柒，注册送试吃，支持 Q 群签到，目前提供低价 Claude 与 DeepSeek 模型。\n\n🗑️ 站点下架：移除「炉边酒馆」。"
+  },
   {
     "date": "2026-12-09",
     "title": "七站上新 · 风辞云分类调整",
