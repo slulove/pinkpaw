@@ -685,13 +685,6 @@ const PAW_DATA = [
     "sign": "不可签到"
   },
   {
-    "name": "小黑小白汪",
-    "url": "https://www.heibaiwoof.com/sign-up?aff=6J6r",
-    "note": "注册送3",
-    "cat": "付费",
-    "sign": "不可签到"
-  },
-  {
     "name": "aiportx",
     "url": "https://www.aiportx.com/register?aff=KRUPSB39DJV8",
     "note": "味道还可以。群内签到，签到不定时开启，详情进群，QQ群311181337",
@@ -923,13 +916,6 @@ const PAW_DATA = [
     "sign": "可签到"
   },
   {
-    "name": "角色ai",
-    "url": "https://roleai.dx.com.ai/?ref=adkB",
-    "note": "注册送2.1元，内置角色AI可站内聊天",
-    "cat": "付费",
-    "sign": "不可签到"
-  },
-  {
     "name": "风辞云",
     "url": "https://ezch.xydaim.cn/register?aff=2C3JENBJWLVX",
     "note": "注册送12.5",
@@ -970,10 +956,36 @@ const PAW_DATA = [
     "note": "注册签到送几百额度",
     "cat": "公益",
     "sign": "可签到"
-  }
-];
+  },
+  {
+    "name": "聚萌岛",
+    "url": "https://jucute.online/sign-up?aff=fCWf",
+    "note": "注册送1额度",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "大鲸鱼api",
+    "url": "https://123782.xyz/register?aff=R4XUTG3CQT38",
+    "note": "DeepSeek模型好用",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "dshapi",
+    "url": "https://api.dshapi.icu/register?aff=3QGQ2JUYQKMU",
+"note": "主 DeepSeek，站内标注满血满缓存",
+     "cat": "付费",
+     "sign": "不可签到"
+   }
+ ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-12-16",
+    "title": "站点避雷 · 三站上新 · 站点下架",
+    "content": "📌 站点避雷「小黑小白汪」：本站下架该站。该站要求必须进群，未进群会被判定为违规并封号；申请解封时会把邀请奖励全额扣除，这一点站内公告此前并未写明。\n\n🆕 新增站点：\n聚萌岛 — 注册送 1 额度，支持签到。\n大鲸鱼 API — DeepSeek 模型表现不错，日常够用。\ndshapi — 限时活动注册送数亿 DeepSeek token，邀请可得更多，站内标注满血满缓存，已实测可用。\n\n🗑️ 站点下架：移除「角色ai」。"
+  },
   {
     "date": "2026-12-10",
     "title": "站点更新 · 置顶推荐 wmxs",
