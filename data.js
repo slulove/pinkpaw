@@ -916,13 +916,6 @@ const PAW_DATA = [
     "sign": "可签到"
   },
   {
-    "name": "风辞云",
-    "url": "https://ezch.xydaim.cn/register?aff=2C3JENBJWLVX",
-    "note": "注册送12.5",
-    "cat": "公益",
-    "sign": "可签到"
-  },
-  {
     "name": "一枝春",
     "url": "https://yizhichun.online/register?aff=KYCLNVXSNHLA",
     "note": "走邀请注册进群送3",
@@ -977,10 +970,43 @@ const PAW_DATA = [
 "note": "主 DeepSeek，站内标注满血满缓存",
      "cat": "付费",
      "sign": "不可签到"
-   }
+   },
+  {
+    "name": "乌托邦",
+    "url": "https://wutuobangapi.com/sign-up?aff=2QDZ",
+    "note": "注册送2，有签到",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "梦语",
+    "url": "https://yumetalk.cloud/register?aff=juW7",
+    "note": "注册送1，有签到",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "语渡",
+    "url": "https://yuduapi.pro/sign-up?aff=u6h4",
+    "note": "注册送5，进群领10，签到有门槛",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "糖果铺",
+    "url": "https://supercandy.love/sign-up?aff=CLqv",
+    "note": "注册送0.5，签到有门槛",
+    "cat": "付费",
+    "sign": "可签到"
+  }
  ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-12-25",
+    "title": "四站上新 · 风辞云下架",
+    "content": "🆕 新增付费站\n乌托邦 — 注册送 2，支持签到。\n梦语 — 注册送 1，支持签到。\n语渡 — 注册送 5，进群可领 10，签到有门槛。\n糖果铺 — 注册送 0.5，签到有门槛。\n\n🗑️ 站点下架：移除「风辞云」，该站已跑路。"
+  },
   {
     "date": "2026-12-16",
     "title": "站点避雷 · 三站上新 · 站点下架",
