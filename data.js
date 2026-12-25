@@ -483,7 +483,7 @@ const PAW_DATA = [
   },
   {
     "name": "keke",
-    "url": "https://api.kekeaitit.com/sign-up?aff=5ByY",
+    "url": "https://api.kekeaittt.com/sign-up?aff=5ByY",
     "note": "兑换任意销售码即可解锁签到，前一天使用额度满 ¥0.30，次日即可签到领取奖励。每日奖励随机，保底 ¥0.10。",
     "cat": "付费",
     "sign": "可签到"
@@ -974,29 +974,57 @@ const PAW_DATA = [
   {
     "name": "乌托邦",
     "url": "https://wutuobangapi.com/sign-up?aff=2QDZ",
-    "note": "注册送2，有签到",
+    "note": "注册送2",
     "cat": "付费",
     "sign": "可签到"
   },
   {
     "name": "梦语",
     "url": "https://yumetalk.cloud/register?aff=juW7",
-    "note": "注册送1，有签到",
+    "note": "注册送1",
     "cat": "付费",
     "sign": "可签到"
   },
   {
     "name": "语渡",
     "url": "https://yuduapi.pro/sign-up?aff=u6h4",
-    "note": "注册送5，进群领10，签到有门槛",
+    "note": "注册送5，进群领10",
     "cat": "付费",
     "sign": "可签到"
   },
   {
     "name": "糖果铺",
     "url": "https://supercandy.love/sign-up?aff=CLqv",
-    "note": "注册送0.5，签到有门槛",
+    "note": "注册送0.5",
     "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "haode",
+    "url": "https://haodeapi.com/register?aff=TDZJ8CKFQ24R",
+    "note": "",
+    "cat": "付费",
+    "sign": "不可签到"
+  },
+  {
+    "name": "方舟",
+    "url": "https://arcabox.org/register?aff=QCLGHAZQ7YDD",
+    "note": "签到有门槛",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "情尘中转站",
+    "url": "https://czrapi.top/next/",
+    "note": "有免费模型",
+    "cat": "公益",
+    "sign": "可签到"
+  },
+  {
+    "name": "omniai",
+    "url": "https://sub.omniai.cc/register?aff=2922e57c9f20",
+    "note": "注册送得多，需要纸飞机",
+    "cat": "公益",
     "sign": "可签到"
   }
  ];
@@ -1004,8 +1032,8 @@ const PAW_DATA = [
 const PAW_NOTICES = [
   {
     "date": "2026-12-25",
-    "title": "四站上新 · 风辞云下架",
-    "content": "🆕 新增付费站\n乌托邦 — 注册送 2，支持签到。\n梦语 — 注册送 1，支持签到。\n语渡 — 注册送 5，进群可领 10，签到有门槛。\n糖果铺 — 注册送 0.5，签到有门槛。\n\n🗑️ 站点下架：移除「风辞云」，该站已跑路。"
+    "title": "八站上新 · 风辞云下架",
+    "content": "🆕 新增付费站\n乌托邦 — 注册送 2。\n梦语 — 注册送 1。\n语渡 — 注册送 5，进群可领 10。\n糖果铺 — 注册送 0.5。\nhaode。\n方舟 — 签到有门槛。\n\n🆕 新增公益站\n情尘中转站 — 有免费模型。\nomniai — 注册送得多，需要纸飞机。\n\n🔄 链接更新：keke 域名更换。\n\n🗑️ 站点下架：移除「风辞云」，该站已跑路。"
   },
   {
     "date": "2026-12-16",
