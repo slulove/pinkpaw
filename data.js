@@ -1026,10 +1026,29 @@ const PAW_DATA = [
     "note": "注册送得多，需要纸飞机",
     "cat": "公益",
     "sign": "可签到"
+  },
+  {
+    "name": "叽歪歪",
+    "url": "https://open.jihh985.cc/register?aff=eDF5",
+    "note": "每天送 token",
+    "cat": "付费",
+    "sign": "可签到"
+  },
+  {
+    "name": "艾莉丝",
+    "url": "https://api.ailisi.uk/sign-up?aff=n6Th",
+    "note": "注册送2",
+    "cat": "付费",
+    "sign": "可签到"
   }
  ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-12-27",
+    "title": "两站上新 · Anx 更新",
+    "content": "🆕 新增付费站\n叽歪歪 — 每天送 token。\n艾莉丝 — 注册送 2。\n\n📢 Anx 站点动态：11labs 语音可用，但不能克隆；fish 免费；哈基米一分起步；按量 k 克一条不到一分。"
+  },
   {
     "date": "2026-12-25",
     "title": "八站上新 · 风辞云下架",
