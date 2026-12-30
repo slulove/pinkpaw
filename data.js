@@ -98,7 +98,7 @@ const PAW_DATA = [
   },
   {
     "name": "萨摩耶耶",
-    "url": "https://samoyeye.com/sign-up?aff=nCJu",
+    "url": "https://samoyeye1.com/sign-up?aff=nCJu",
     "note": "注册送1",
     "cat": "付费",
     "sign": "可签到"
@@ -1040,10 +1040,22 @@ const PAW_DATA = [
     "note": "注册送2",
     "cat": "付费",
     "sign": "可签到"
+  },
+  {
+    "name": "ai福利站",
+    "url": "https://apifuli.com/register?aff=U3Z54EEEHMHH",
+    "note": "",
+    "cat": "公益",
+    "sign": "可签到"
   }
  ];
 
 const PAW_NOTICES = [
+  {
+    "date": "2026-12-30",
+    "title": "公益站上新 · Anx 动态 · 链接更新",
+    "content": "🆕 新增公益站\nai福利站 — 支持签到。\n\n📢 Anx 站点动态：ElevenLabs 服务恢复，可以克隆；fish 将下架。\n\n🔄 链接更新：萨摩耶耶已换新域名。"
+  },
   {
     "date": "2026-12-27",
     "title": "两站上新 · Anx 更新",
